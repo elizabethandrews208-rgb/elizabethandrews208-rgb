@@ -6,7 +6,7 @@ Professional**
 Lagos, Nigeria\
 **Phone:** 08136590674 \| 08169880334\
 **Email:** elizabethandrews208@gmail.com\
-**GitHub:** https://github.com/elizabethandrews208-rgb\
+**GitHub:** https://github.com/elizabethandrews208-rgb
 **LinkedIn:** https://www.linkedin.com/in/elizabeth-andrews-4ba369427
 
 ## Professional Summary
